@@ -1,0 +1,6 @@
+{
+  "name": "ARQUO",
+  "description": "AI Architecture App mapping full design flows from land analysis to 3D models and cost estimation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
